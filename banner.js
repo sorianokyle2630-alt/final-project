@@ -941,7 +941,7 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/banner_atlas_1.png", id:"banner_atlas_1"}
+		{src:"banner_atlas_1.png", id:"banner_atlas_1"}
 	],
 	preloads: []
 };
