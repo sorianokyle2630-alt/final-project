@@ -1452,10 +1452,14 @@ footer .footer-submit-btn {
     box-shadow: none;
     background-color: rgba(255, 251, 249, 0.9);
   }
-  .hero-banner-container {
-    width: 94%;
-    margin-top: 1.25rem;
-    border-radius: 16px;
+ .hero-banner-iframe {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  aspect-ratio: 800 / 300;
+  border: none;
+  display: block;
+}
   }
   main {
     padding: 2.5rem 1.5rem;
